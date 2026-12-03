@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b33"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+    <pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#58a6ff" stroke-opacity="0.08"/></pattern>
+  </defs>
+  <rect width="880" height="240" rx="14" fill="url(#bg)"/>
+  <rect width="880" height="240" rx="14" fill="url(#g)"/>
+  <path d="M0 205 Q110 175 220 205 T440 205 T660 205 T880 205 T1100 205 T1320 205 V240 H0Z" fill="url(#ac)" fill-opacity="0.16"><animateTransform attributeName="transform" type="translate" values="0 0;-440 0" dur="10s" repeatCount="indefinite"/></path>
+  <path d="M0 215 Q110 190 220 215 T440 215 T660 215 T880 215 T1100 215 T1320 215 V240 H0Z" fill="url(#ac)" fill-opacity="0.12"><animateTransform attributeName="transform" type="translate" values="-440 0;0 0" dur="14s" repeatCount="indefinite"/></path>
+  <circle cx="420" cy="60" r="3" fill="#58a6ff"><animate attributeName="cy" values="60;42;60" dur="5s" repeatCount="indefinite"/></circle>
+  <circle cx="500" cy="170" r="2.5" fill="#bc8cff"><animate attributeName="cy" values="170;148;170" dur="6s" repeatCount="indefinite"/></circle>
+  <circle cx="560" cy="80" r="2" fill="#58a6ff"><animate attributeName="cy" values="80;98;80" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="610" cy="40" r="3" fill="#bc8cff"><animate attributeName="cy" values="40;60;40" dur="7s" repeatCount="indefinite"/></circle>
+  <circle cx="360" cy="150" r="2" fill="#58a6ff"><animate attributeName="cy" values="150;132;150" dur="5.5s" repeatCount="indefinite"/></circle>
+  <text x="60" y="48" font-family="Consolas,monospace" font-size="14" fill="#8b949e">// building things end to end</text>
+  <text x="60" y="108" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="56" font-weight="700" fill="url(#ac)" opacity="0">Abhiss<animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="-30 0" to="0 0" dur="1.2s" fill="freeze"/></text>
+  <rect x="60" y="122" width="0" height="3" rx="1.5" fill="url(#ac)"><animate attributeName="width" from="0" to="280" begin="0.8s" dur="1s" fill="freeze"/></rect>
+  <text x="60" y="162" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" fill="#c9d1d9" opacity="0">Full-stack Developer<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.29;0.33;1" dur="9s" repeatCount="indefinite"/></text>
+  <text x="60" y="162" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" fill="#c9d1d9" opacity="0">Generative AI Engineer<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3333;0.3733;0.6233;0.6667;1" dur="9s" repeatCount="indefinite"/></text>
+  <text x="60" y="162" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" fill="#c9d1d9" opacity="0">Deep Learning Researcher<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.6667;0.7067;0.9567;1" dur="9s" repeatCount="indefinite"/></text>
+  <g transform="translate(740 115)">
+    <circle r="58" fill="none" stroke="url(#ac)" stroke-width="2" stroke-dasharray="8 10"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/></circle>
+    <circle r="38" fill="none" stroke="#58a6ff" stroke-opacity="0.5" stroke-dasharray="3 6"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="9s" repeatCount="indefinite"/></circle>
+    <text text-anchor="middle" y="9" font-size="26" font-family="Consolas,monospace" fill="#c9d1d9">&lt;/&gt;</text>
+  </g>
+</svg>
