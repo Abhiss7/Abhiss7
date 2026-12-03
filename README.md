@@ -20,8 +20,3 @@ I build web apps and LLM-powered tools, mostly in TypeScript and Python, and lik
 🌐 Full-stack web development
 
 🧠 Deep learning research
-
-## GitHub stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Abhiss7&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abhiss7&layout=compact&theme=tokyonight&hide_border=true)
