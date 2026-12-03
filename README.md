@@ -20,3 +20,12 @@ I build web apps and LLM-powered tools, mostly in TypeScript and Python, and lik
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+## Contribution graph
+
+<img src="https://raw.githubusercontent.com/Abhiss7/Abhiss7/output/github-snake-dark.svg" width="100%" alt="Contribution graph snake animation" />
+
+## Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
