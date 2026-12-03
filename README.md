@@ -25,7 +25,5 @@ I build web apps and LLM-powered tools, mostly in TypeScript and Python, and lik
 
 <img src="https://raw.githubusercontent.com/Abhiss7/Abhiss7/output/github-snake-dark.svg" width="100%" alt="Contribution graph snake animation" />
 
-## Recent activity
-
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
