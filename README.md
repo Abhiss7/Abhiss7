@@ -25,6 +25,12 @@ I build web apps and LLM-powered tools, mostly in TypeScript and Python, and lik
 
 <img src="https://raw.githubusercontent.com/Abhiss7/Abhiss7/main/research.svg" width="100%" alt="Research publications and citation metrics" />
 
+## Publications
+
+<a href="https://scholar.google.com/citations?user=oQBpYnkAAAAJ"><img src="https://raw.githubusercontent.com/Abhiss7/Abhiss7/main/publications.svg" width="100%" alt="Selected publications with citation counts, from Google Scholar" /></a>
+
+[View the full list on Google Scholar](https://scholar.google.com/citations?user=oQBpYnkAAAAJ)
+
 ## Contribution graph
 
 <img src="https://raw.githubusercontent.com/Abhiss7/Abhiss7/output/github-snake-dark.svg" width="100%" alt="Contribution graph snake animation" />
