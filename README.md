@@ -1,8 +1,16 @@
-# Hey, I'm Abhiss 👋
+<div align="center">
 
-### Full-stack & Generative AI developer
+<img src="https://raw.githubusercontent.com/Abhiss7/Abhiss7/main/header.svg" width="100%" alt="Abhiss - Full-stack and Generative AI developer" />
+
+</div>
 
 I build web apps and LLM-powered tools, mostly in TypeScript and Python, and like taking an idea all the way to something people can actually use.
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Abhiss7/Abhiss7/main/terminal.svg" width="100%" alt="Terminal card with stack and focus areas" />
+
+</div>
 
 ## What I work with
 
@@ -12,11 +20,3 @@ I build web apps and LLM-powered tools, mostly in TypeScript and Python, and lik
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-## Focus areas
-
-🤖 Generative AI and LLM applications
-
-🌐 Full-stack web development
-
-🧠 Deep learning research
