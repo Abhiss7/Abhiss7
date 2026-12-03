@@ -21,6 +21,10 @@ I build web apps and LLM-powered tools, mostly in TypeScript and Python, and lik
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+## Research
+
+<img src="https://raw.githubusercontent.com/Abhiss7/Abhiss7/main/research.svg" width="100%" alt="Research publications and citation metrics" />
+
 ## Contribution graph
 
 <img src="https://raw.githubusercontent.com/Abhiss7/Abhiss7/output/github-snake-dark.svg" width="100%" alt="Contribution graph snake animation" />
