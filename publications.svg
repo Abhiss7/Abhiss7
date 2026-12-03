@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b33"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+    <linearGradient id="tx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+    <pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#58a6ff" stroke-opacity="0.07"/></pattern>
+  </defs>
+  <rect width="880" height="480" rx="14" fill="url(#bg)"/>
+  <rect width="880" height="480" rx="14" fill="url(#g)"/>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+    <text x="40" y="44" font-size="24" font-weight="700" fill="url(#tx)">Publications</text>
+    <text x="190" y="44" font-family="Consolas,monospace" font-size="13" fill="#8b949e">// Google Scholar: 39 citations, h-index 4, i10-index 1</text>
+    <rect x="40" y="54" width="0" height="2" rx="1" fill="url(#tx)"><animate attributeName="width" from="0" to="800" dur="1.4s" fill="freeze"/></rect>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="-24 0" to="0 0" begin="0.3s" dur="0.5s" fill="freeze"/>
+      <rect x="40" y="74" width="800" height="38" rx="8" fill="#0d1117" stroke="#30363d"/><rect x="40" y="74" width="4" height="38" rx="2" fill="url(#ac)"/>
+      <text x="58" y="91" font-size="13" fill="#c9d1d9">Deep learning architectures for Alzheimer's disease classification using convolutional neural networks</text>
+      <text x="58" y="105" font-family="Consolas,monospace" font-size="11" fill="#8b949e">2024 · E-mobility, Power Control and Smart Systems</text>
+      <rect x="756" y="82" width="72" height="22" rx="11" fill="#58a6ff" fill-opacity="0.15" stroke="#58a6ff" stroke-opacity="0.5"><animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/></rect><text x="792" y="97" text-anchor="middle" font-size="12" fill="#79c0ff">10 cited</text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.55s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="-24 0" to="0 0" begin="0.55s" dur="0.5s" fill="freeze"/>
+      <rect x="40" y="120" width="800" height="38" rx="8" fill="#0d1117" stroke="#30363d"/><rect x="40" y="120" width="4" height="38" rx="2" fill="url(#ac)"/>
+      <text x="58" y="137" font-size="13" fill="#c9d1d9">Optimized deep learning approaches for sugarcane leaf disease classification using CNN model</text>
+      <text x="58" y="151" font-family="Consolas,monospace" font-size="11" fill="#8b949e">2024 · International Conference on Data Intelligence and Cognitive …</text>
+      <rect x="756" y="128" width="72" height="22" rx="11" fill="#bc8cff" fill-opacity="0.15" stroke="#bc8cff" stroke-opacity="0.5"><animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="3s" begin="0.3s" repeatCount="indefinite"/></rect><text x="792" y="143" text-anchor="middle" font-size="12" fill="#d2a8ff">9 cited</text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="-24 0" to="0 0" begin="0.8s" dur="0.5s" fill="freeze"/>
+      <rect x="40" y="166" width="800" height="38" rx="8" fill="#0d1117" stroke="#30363d"/><rect x="40" y="166" width="4" height="38" rx="2" fill="url(#ac)"/>
+      <text x="58" y="183" font-size="13" fill="#c9d1d9">Enhancing Sunflower Disease Identification with CNN-SVM Integration</text>
+      <text x="58" y="197" font-family="Consolas,monospace" font-size="11" fill="#8b949e">2023 · International Conference on Smart Generation Computing …</text>
+      <rect x="756" y="174" width="72" height="22" rx="11" fill="#58a6ff" fill-opacity="0.15" stroke="#58a6ff" stroke-opacity="0.5"><animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="3s" begin="0.6s" repeatCount="indefinite"/></rect><text x="792" y="189" text-anchor="middle" font-size="12" fill="#79c0ff">7 cited</text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.05s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="-24 0" to="0 0" begin="1.05s" dur="0.5s" fill="freeze"/>
+      <rect x="40" y="212" width="800" height="38" rx="8" fill="#0d1117" stroke="#30363d"/><rect x="40" y="212" width="4" height="38" rx="2" fill="url(#ac)"/>
+      <text x="58" y="229" font-size="13" fill="#c9d1d9">Classification of Shells and Pebbles Using CNN with MobileNetV2 Transfer Learning</text>
+      <text x="58" y="243" font-family="Consolas,monospace" font-size="11" fill="#8b949e">2024 · World Conference on Communication &amp; Computing (WCONF)</text>
+      <rect x="756" y="220" width="72" height="22" rx="11" fill="#bc8cff" fill-opacity="0.15" stroke="#bc8cff" stroke-opacity="0.5"><animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="3s" begin="0.9s" repeatCount="indefinite"/></rect><text x="792" y="235" text-anchor="middle" font-size="12" fill="#d2a8ff">4 cited</text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.3s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="-24 0" to="0 0" begin="1.3s" dur="0.5s" fill="freeze"/>
+      <rect x="40" y="258" width="800" height="38" rx="8" fill="#0d1117" stroke="#30363d"/><rect x="40" y="258" width="4" height="38" rx="2" fill="url(#ac)"/>
+      <text x="58" y="275" font-size="13" fill="#c9d1d9">A scene perception system for visually impaired based on object detection and classification using CNN</text>
+      <text x="58" y="289" font-family="Consolas,monospace" font-size="11" fill="#8b949e">2020 · ITM Web of Conferences 32, 03039</text>
+      <rect x="756" y="266" width="72" height="22" rx="11" fill="#58a6ff" fill-opacity="0.15" stroke="#58a6ff" stroke-opacity="0.5"><animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="3s" begin="1.2s" repeatCount="indefinite"/></rect><text x="792" y="281" text-anchor="middle" font-size="12" fill="#79c0ff">4 cited</text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.55s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="-24 0" to="0 0" begin="1.55s" dur="0.5s" fill="freeze"/>
+      <rect x="40" y="304" width="800" height="38" rx="8" fill="#0d1117" stroke="#30363d"/><rect x="40" y="304" width="4" height="38" rx="2" fill="url(#ac)"/>
+      <text x="58" y="321" font-size="13" fill="#c9d1d9">Walnut leaf disease identification with multi-level CNN architecture</text>
+      <text x="58" y="335" font-family="Consolas,monospace" font-size="11" fill="#8b949e">2024 · International Conference for Innovation in Technology (INOCON)</text>
+      <rect x="756" y="312" width="72" height="22" rx="11" fill="#bc8cff" fill-opacity="0.15" stroke="#bc8cff" stroke-opacity="0.5"><animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="3s" begin="1.5s" repeatCount="indefinite"/></rect><text x="792" y="327" text-anchor="middle" font-size="12" fill="#d2a8ff">3 cited</text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.8s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="-24 0" to="0 0" begin="1.8s" dur="0.5s" fill="freeze"/>
+      <rect x="40" y="350" width="800" height="38" rx="8" fill="#0d1117" stroke="#30363d"/><rect x="40" y="350" width="4" height="38" rx="2" fill="url(#ac)"/>
+      <text x="58" y="367" font-size="13" fill="#c9d1d9">Comparative Analysis of CNN-Based Approaches for Flower Classification</text>
+      <text x="58" y="381" font-family="Consolas,monospace" font-size="11" fill="#8b949e">2026 · Smart Agricultural Technology</text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.05s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="-24 0" to="0 0" begin="2.05s" dur="0.5s" fill="freeze"/>
+      <rect x="40" y="396" width="800" height="38" rx="8" fill="#0d1117" stroke="#30363d"/><rect x="40" y="396" width="4" height="38" rx="2" fill="url(#ac)"/>
+      <text x="58" y="413" font-size="13" fill="#c9d1d9">Seeing the Skin Deeper: Interpretable Multi-Task Framework for Skin Lesion Diagnosis Using Superpixel Graphs</text>
+      <text x="58" y="427" font-family="Consolas,monospace" font-size="11" fill="#8b949e">2026 · IEEE Access</text></g>
+    <text x="40" y="464" font-family="Consolas,monospace" font-size="12" fill="#8b949e" opacity="0">+ more on Google Scholar<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.3;1" begin="2.4s" dur="1s" fill="freeze"/></text>
+  </g>
+</svg>
